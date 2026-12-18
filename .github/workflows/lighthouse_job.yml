@@ -31,7 +31,7 @@ jobs:
 
       - name: Audit pages using lighthouse
         continue-on-error: true
-        uses: treosh/lighthouse-ci-action@13.8.0
+        uses: treosh/lighthouse-ci-action@13.9.0
         with:
           configPath: "./lighthouserc.json"
           budgetPath: ./src/_includes/budget.json
