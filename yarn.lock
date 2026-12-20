@@ -143,19 +143,19 @@
   resolved "https://registry.yarnpkg.com/@babel/compat-data/-/compat-data-8.1.7.tgz#e2d5ca8930582840cfdcb2d0040df1119db662b9"
   integrity sha512-gOxeOLcQCvKeFPhzN1Z4prY+x5nHSCOPEj5Qs7VgL5LwVum2EMzh0C+cgNM02LHhSaJFIQu69LcHwF0cQqKixQ==
 
-"@babel/core@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.7.tgz#d82f5a0825268ec1fb07009fa17bec872e6991f8"
-  integrity sha512-H8ZCZ7iq4Gh+CMe14cf2MiA3njhQ+ko5L8fKphEsIsdAsCtM1wpaujpdWMOEcLvkzNaeDM7XTmpVR9n6eBTDAw==
+"@babel/core@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/core/-/core-8.1.8.tgz#2648269183ece1e1ad71f545589f456bd93b190a"
+  integrity sha512-OjxntTfWAy184nySj9rZPkN3XqW2VAN9E9r1dvla61+HMUiPMlOrl8mN59i22MoFAVooE20rnZrezM8JGpI2mA==
   dependencies:
-    "@babel/code-frame" "^8.1.5"
-    "@babel/generator" "^8.1.7"
+    "@babel/code-frame" "^8.1.8"
+    "@babel/generator" "^8.1.8"
     "@babel/helper-compilation-targets" "^8.1.5"
-    "@babel/helpers" "^8.1.7"
-    "@babel/parser" "^8.1.7"
+    "@babel/helpers" "^8.1.8"
+    "@babel/parser" "^8.1.8"
     "@babel/template" "^8.1.5"
-    "@babel/traverse" "^8.1.7"
-    "@babel/types" "^8.1.6"
+    "@babel/traverse" "^8.1.8"
+    "@babel/types" "^8.1.8"
     "@types/convert-source-map" "^2.0.0"
     "@types/gensync" "^1.0.5"
     convert-source-map "^2.0.0"
@@ -166,16 +166,16 @@
     obug "^3.0.0"
     verkit "^0.5.0"
 
-"@babel/eslint-parser@8.1.7":
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.7.tgz#929e7487e7af8332c6a35fb7007dbcc77b252611"
-  integrity sha512-yIpiffZ/vomatGRl2fDpc64hQoZclblHyo4V/xgW24y9oKG6D/JFBYvNYkb1FP3A2qvRm+3jlIdASnzCCWy7wg==
+"@babel/eslint-parser@8.1.8":
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/@babel/eslint-parser/-/eslint-parser-8.1.8.tgz#82ac381537a67235d46336ee4a051faf5c921736"
+  integrity sha512-PZPbPEMsiDYm/7XkqDTZIrwtDc7EI2uy9xM1jGH4WCfvB5wQ8u+2ZTYx+KYkD1e5Ys4k9Qf+SPbhKsifw4kLDQ==
   dependencies:
     eslint-scope "^9.1.0"
     eslint-visitor-keys "^5.0.0"
     verkit "^0.5.0"
 
-"@babel/generator@^8.1.7", "@babel/generator@^8.1.8":
+"@babel/generator@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-8.1.8.tgz#296584e7e16a227c24dd5c41b6c765e52f6fda4c"
   integrity sha512-cc0SiuGKgdSOW4Mi8RUg2Z7LOwP+ZF+eBKb4C1gfHH+GPxYNLdyV6rjnDycX/t7pcaf08WUxFaUgPxOUc8TEKg==
@@ -321,7 +321,7 @@
     "@babel/traverse" "^8.1.5"
     "@babel/types" "^8.1.5"
 
-"@babel/helpers@^8.1.7":
+"@babel/helpers@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/helpers/-/helpers-8.1.8.tgz#1b6a3982f531fe65c3b1017468b8fa942616b24f"
   integrity sha512-X3tVP0Napyf0bR+M0WiaIUldHl6dQrNeu7V0ASxELae48GeW3SKk3WXcHEbUcC7dZxVm951NlkvTxQpTumUsbQ==
@@ -329,7 +329,7 @@
     "@babel/template" "^8.1.5"
     "@babel/types" "^8.1.8"
 
-"@babel/parser@^8.1.5", "@babel/parser@^8.1.7", "@babel/parser@^8.1.8":
+"@babel/parser@^8.1.5", "@babel/parser@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.8.tgz#609ea115dd597f62803da4a1a47fec93378c3a7c"
   integrity sha512-vkFZwndN5f1M+pAPAYVqZo8G00Sc4UA3YnHfPbv5yKAgyPq6PwmDnX/W16/7cW3/p52EF1S6aoh+Ex8oSEGo3w==
@@ -867,7 +867,7 @@
     "@babel/parser" "^8.1.5"
     "@babel/types" "^8.1.5"
 
-"@babel/traverse@^8.1.5", "@babel/traverse@^8.1.7", "@babel/traverse@^8.1.8":
+"@babel/traverse@^8.1.5", "@babel/traverse@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-8.1.8.tgz#ef1e5f0a3da9875e25a544aa837424767217b555"
   integrity sha512-vQWYv4POkUnxVKHzKnpuBdwGkDRo6e1mIwoXEVJFknD1j9cHQ6IMkELzKdwvLAVQwbthDemHYe+HeIGxlHUaFA==
@@ -880,7 +880,7 @@
     "@babel/types" "^8.1.8"
     obug "^3.0.0"
 
-"@babel/types@^8.0.0", "@babel/types@^8.1.5", "@babel/types@^8.1.6", "@babel/types@^8.1.8":
+"@babel/types@^8.0.0", "@babel/types@^8.1.5", "@babel/types@^8.1.8":
   version "8.1.8"
   resolved "https://registry.yarnpkg.com/@babel/types/-/types-8.1.8.tgz#82053ef9eab316fc9ae9b27e085c4de689baa427"
   integrity sha512-w3mTVpalNxUkJYefGAdlRZv+58cxy/DbyR1/78a98hZosWRkGxWGy4Kj4kuMxB0N25vOrKo26G1TU4N+43Loqw==
@@ -1279,6 +1279,11 @@ argparse@^3.0.3:
   version "3.0.4"
   resolved "https://registry.yarnpkg.com/argparse/-/argparse-3.0.4.tgz#ba802dd75fdc3d5bdcb4339b713d62c6c5d4565d"
   integrity sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA==
+
+argparse@^3.0.4:
+  version "3.0.5"
+  resolved "https://registry.yarnpkg.com/argparse/-/argparse-3.0.5.tgz#a83453fb311e239c987ba94e76574f760bd9e789"
+  integrity sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw==
 
 array-union@^1.0.1:
   version "1.0.2"
@@ -2517,7 +2522,7 @@ linkify-it@^5.0.4:
   dependencies:
     uc.micro "^2.0.0"
 
-linkify-it@^6.1.0:
+linkify-it@^6.1.0, linkify-it@^6.1.2:
   version "6.1.2"
   resolved "https://registry.yarnpkg.com/linkify-it/-/linkify-it-6.1.2.tgz#0dbd81d48966bec3be1b8272ba6ef7cb1cf775ce"
   integrity sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==
@@ -2558,14 +2563,14 @@ luxon@^3.7.2:
   resolved "https://registry.yarnpkg.com/luxon/-/luxon-3.7.2.tgz#d697e48f478553cca187a0f8436aff468e3ba0ba"
   integrity sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==
 
-markdown-it@15.0.3, markdown-it@~15.0.3:
-  version "15.0.3"
-  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.0.3.tgz#2a69a26db9abb63340512bfde0c4f4ae6db671eb"
-  integrity sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==
+markdown-it@15.1.0:
+  version "15.1.0"
+  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.1.0.tgz#43549ce547461f4fd5e1facd27f02a43382b2faf"
+  integrity sha512-E6taz2PK9J4gjjLUWLEbUO3l6wnlxUMY4rD221N9SQgusthhVyumVewMFdH+qSnIvD6y4Gq5pcEpIhUCeVnsCQ==
   dependencies:
-    argparse "^3.0.3"
+    argparse "^3.0.4"
     entities "^8.1.0"
-    linkify-it "^6.1.0"
+    linkify-it "^6.1.2"
     mdurl "^2.1.0"
     punycode.js "^2.3.1"
     uc.micro "^3.0.0"
@@ -2581,6 +2586,18 @@ markdown-it@^14.3.3:
     mdurl "^2.0.0"
     punycode.js "^2.3.1"
     uc.micro "^2.1.0"
+
+markdown-it@~15.0.3:
+  version "15.0.3"
+  resolved "https://registry.yarnpkg.com/markdown-it/-/markdown-it-15.0.3.tgz#2a69a26db9abb63340512bfde0c4f4ae6db671eb"
+  integrity sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==
+  dependencies:
+    argparse "^3.0.3"
+    entities "^8.1.0"
+    linkify-it "^6.1.0"
+    mdurl "^2.1.0"
+    punycode.js "^2.3.1"
+    uc.micro "^3.0.0"
 
 markdownlint-cli@0.50.1:
   version "0.50.1"
@@ -3412,10 +3429,10 @@ rxjs@7.8.2:
   resolved "https://registry.yarnpkg.com/safer-buffer/-/safer-buffer-2.1.2.tgz#44fa161b0187b9549dd84bb91802f9bd8385cd6a"
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
-sass@1.109.0:
-  version "1.109.0"
-  resolved "https://registry.yarnpkg.com/sass/-/sass-1.109.0.tgz#e071643a0ea6f02124d73354b6e628f66029910d"
-  integrity sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==
+sass@2.1.0:
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/sass/-/sass-2.1.0.tgz#4019516994b9a9e70768acba9a21b1479f17c4d8"
+  integrity sha512-H7D6hisn2FtUX4w4wWIuhphVdr9ApcPD6Cn1K6ts/leVtOSUtnT03ZcBGhTHTEy3F6nkF6hQiLWSyP5Slx1l1Q==
   dependencies:
     chokidar "^5.0.0"
     immutable "^5.1.5"
